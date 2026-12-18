@@ -1,4 +1,5 @@
 ---
+description: "Teaching by Guillaume Steimer at the University of Strasbourg: object-oriented programming in Python and C++, algebra and scientific computing."
 hide:
   - navigation
   - toc

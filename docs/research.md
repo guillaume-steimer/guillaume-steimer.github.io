@@ -1,4 +1,5 @@
 ---
+description: "Research of Guillaume Steimer: publications, PhD thesis and talks on model order reduction for Hamiltonian systems and AI-enhanced iterative methods."
 hide:
   - navigation
 ---

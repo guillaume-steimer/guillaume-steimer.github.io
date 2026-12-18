@@ -1,4 +1,5 @@
 ---
+description: "Curriculum vitae of Guillaume Steimer, applied mathematician and postdoctoral researcher at CERFACS."
 hide:
   - navigation
   - toc
