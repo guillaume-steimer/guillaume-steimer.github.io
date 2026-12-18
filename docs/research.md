@@ -50,7 +50,7 @@ From October 2021 to September 2025, I was a PhD student within the [MOCO](https
   PhD thesis, Université de Strasbourg, 2025.  
   [HAL](https://theses.hal.science/tel-05351737){ .pub-link } [PDF](assets/manuscrit_steimer.pdf){ .pub-link } [BibTeX](assets/bib/steimer2025thesis.bib){ .pub-link .pub-link--bib title="Copy BibTeX" }
 
-## (Some) conferences, oral presentations and seminars
+## Some conferences, oral presentations and seminars
 
 * *Model order reduction method for Hamiltonian dynamics using deep learning*  
   R. Côte, E. Franck, L. Navoret, G. Steimer, V. Vigon  

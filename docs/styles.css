@@ -407,3 +407,57 @@
   background-color: var(--deco-brass);
   border-color: var(--deco-brass);
 }
+
+/* =====================================================================
+   4. Néon dans la barre du haut
+   ===================================================================== */
+
+/* Mode sombre : barre bleu nuit pour faire ressortir le néon */
+[data-md-color-scheme="slate"] .md-header,
+[data-md-color-scheme="slate"] .md-tabs {
+  background-color: #0B1E2D;
+}
+
+[data-md-color-scheme="slate"] .md-header {
+  border-bottom: 2px solid rgba(255,180,0,0.55);
+}
+
+[data-md-color-scheme="slate"] .md-tabs {
+  border-bottom: 1px solid rgba(255,180,0,0.3);
+}
+
+/* Le nom du site en tube néon ambre : cœur clair, halo doré */
+.md-header__title {
+  color: #FFF3D1;
+  text-shadow:
+    0 0 2px #FFF3D1,
+    0 0 6px #FFC83D,
+    0 0 12px #FFB400,
+    0 0 22px rgba(255,180,0,0.75),
+    0 0 38px rgba(255,140,0,0.45);
+  animation: neon-flicker 11s infinite;
+}
+
+/* Léger grésillement de temps en temps, puis le tube se rallume */
+@keyframes neon-flicker {
+  0%, 89%, 91.5%, 93%, 100% {
+    opacity: 1;
+    text-shadow:
+      0 0 2px #FFF3D1,
+      0 0 6px #FFC83D,
+      0 0 12px #FFB400,
+      0 0 22px rgba(255,180,0,0.75),
+      0 0 38px rgba(255,140,0,0.45);
+  }
+  90%, 92.2% {
+    opacity: 0.55;
+    text-shadow: 0 0 2px rgba(255,200,61,0.4);
+  }
+}
+
+/* Pas de grésillement si le visiteur a demandé moins d'animations */
+@media (prefers-reduced-motion: reduce) {
+  .md-header__title {
+    animation: none;
+  }
+}
