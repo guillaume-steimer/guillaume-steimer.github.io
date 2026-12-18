@@ -68,3 +68,4 @@ extra_css:
 extra_javascript:
   - javascripts/videos.js
   - javascripts/bibtex.js
+  - javascripts/ocean.js
