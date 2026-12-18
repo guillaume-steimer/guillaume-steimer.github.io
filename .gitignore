@@ -13,3 +13,6 @@ venv.bak/
 
 # Site généré par MkDocs (déployé sur la branche gh-pages)
 site/
+
+# macOS
+.DS_Store

@@ -43,8 +43,5 @@ plugins:
   - search
   - print-site
 
-
-
-
-
-
+extra_css:
+  - styles.css

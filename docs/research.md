@@ -1,25 +1,35 @@
 ---
 hide:
   - navigation
-  - toc
 ---
 
-# Domain & activity
+# Research
+
+## Domain & activity
 
 Since September 2026, I have been a postdoctoral researcher within the [CONCACE team](https://concace.gitlabpages.inria.fr/), based at [CERFACS](https://cerfacs.fr/) in Toulouse. My research focuses on hybrid AI-enhanced large-scale iterative methods.
 
 From October 2021 to September 2025, I was a PhD student within the [MOCO](https://irma.math.unistra.fr/teams/moco.html) and [MACARON](https://www.inria.fr/en/macaron) teams. My research focused on model order reduction (MOR) for Hamiltonian systems.
 
 
-![shallow_water](assets/example1_midpoint.gif){ width="40%" style="display:block; margin:auto;" }
+<div class="gallery">
+<figure>
+  <img src="../assets/shallow_water_light.gif#only-light" srcset="../assets/shallow_water_light.gif 1x, ../assets/shallow_water_light@2x.gif 2x" width="560" height="440" alt="shallow_water" loading="lazy">
+  <img src="../assets/shallow_water_dark.gif#only-dark" srcset="../assets/shallow_water_dark.gif 1x, ../assets/shallow_water_dark@2x.gif 2x" width="560" height="440" alt="shallow_water" loading="lazy">
+  <figcaption>Figure – Shallow water simulation.</figcaption>
+</figure>
+<figure>
+  <img src="../assets/two_stream_light.gif#only-light" srcset="../assets/two_stream_light.gif 1x, ../assets/two_stream_light@2x.gif 2x" width="560" height="440" alt="two_stream" loading="lazy">
+  <img src="../assets/two_stream_dark.gif#only-dark" srcset="../assets/two_stream_dark.gif 1x, ../assets/two_stream_dark@2x.gif 2x" width="560" height="440" alt="two_stream" loading="lazy">
+  <figcaption>Figure – Two-stream instability (Vlasov–Poisson).</figcaption>
+</figure>
+</div>
 
-<span style="display:block; text-align:center; font-size:0.9em;">Figure – Shallow water simulation.</span>
-
-# Publications & preprints
+## Publications & preprints
 
 * *Reduced particle-in-cell method for the Vlasov–Poisson system using autoencoder and Hamiltonian neural networks*  
   R. Côte, E. Franck, L. Navoret, G. Steimer, V. Vigon  
-  Adv. Comput. Math., 2026. [doi:10.1007/s10444-026-10364-x](https://doi.org/10.1007/s10444-026-10364-x), [hal-05116555](https://hal.science/hal-05116555)(v1), [arXiv:2506.15203](https://arxiv.org/abs/2506.15203)(v1)
+  Adv. Comput. Math., 2026. [doi:10.1007/s10444-026-10364-x](https://doi.org/10.1007/s10444-026-10364-x), [hal-05116555](https://hal.science/hal-05116555) (v1), [arXiv:2506.15203](https://arxiv.org/abs/2506.15203) (v1)
 
 * *Reduced order modeling using auto-encoder and Hamiltonian neural networks*  
   R. Côte, E. Franck, L. Navoret, V. Vigon, G. Steimer  
@@ -30,13 +40,13 @@ From October 2021 to September 2025, I was a PhD student within the [MOCO](https
   E. Franck, I. Labanni, Y. Nasseri, L. Navoret, G. Parasiliti Rantone, G. Steimer  
   ESAIM: ProcS; 2024. [doi:10.1051/proc/202477213](https://doi.org/10.1051/proc/202477213), [hal-04099697](https://hal.science/hal-04099697v3) 
 
-# Thesis
+## Thesis
 
 * *Model order reduction method for Hamiltonian dynamics using deep learning*  
   G. Steimer  
   PhD thesis, Université de Strasbourg, 2025. [tel-05219770](https://theses.hal.science/tel-05219770)
 
-# (Some) conferences, oral presentations and seminars
+## (Some) conferences, oral presentations and seminars
 
 * *Model order reduction method for Hamiltonian dynamics using deep learning*  
   R. Côte, E. Franck, L. Navoret, G. Steimer, V. Vigon  
@@ -44,7 +54,7 @@ From October 2021 to September 2025, I was a PhD student within the [MOCO](https
 
 * *Model order reduction method for Hamiltonian dynamics using deep learning*  
   G. Steimer  
-  PhD defense, Université de Strasbourg, France, Septembre 12, 2025. [slides](assets/slides/slides_soutenance.pdf)
+  PhD defense, Université de Strasbourg, France, September 12, 2025. [slides](assets/slides/slides_soutenance.pdf)
 
 * *Model order reduction of Hamiltonian systems*  
   G. Steimer  
@@ -58,6 +68,6 @@ From October 2021 to September 2025, I was a PhD student within the [MOCO](https
 
 
 
-# CEMRACS summer school 2022
+## CEMRACS summer school 2022
 
 I participated in [CEMRACS 2022](http://smai.emath.fr/cemracs/cemracs22/index.html) on the theme "Transport in Physics, Biology, and Urban Traffic". I took part in a project titled "Model order reduction in velocity space and learning for the Vlasov-Maxwell equations" which resulted in a publication [doi:10.1051/proc/202477213](https://doi.org/10.1051/proc/202477213).

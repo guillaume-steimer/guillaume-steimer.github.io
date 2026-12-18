@@ -6,4 +6,4 @@ hide:
 
 # Link to my CV
 
-[full CV (english)](assets/cv/curiculum.pdf)
+[full CV (english)](assets/cv/curriculum.pdf)
