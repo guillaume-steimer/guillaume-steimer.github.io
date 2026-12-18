@@ -1,5 +1,7 @@
-/* Ambiance sous-marine / art déco : uniquement en mode sombre (slate),
-   le mode clair garde le thème Material par défaut */
+/* Ambiance Art déco :
+   - mode sombre (slate) : cité sous-marine, bleu nuit et ambre
+   - mode clair (default) : affiche Art déco, papier ivoire, laiton et vert d'eau
+     (voir la section « Mode clair » à la fin du fichier) */
 
 /* Fond général avec dégradé */
 [data-md-color-scheme="slate"] .md-main {
@@ -201,17 +203,19 @@
 }
 
 /* =====================================================================
-   Ambiance Art déco sous-marine : ornements en laiton et hublots
+   Ambiance Art déco sous-marine : ornements en laiton
    ===================================================================== */
 
 :root {
   --deco-brass: #B08D3C;          /* laiton, lisible sur fond clair */
   --deco-brass-light: #E8C26A;
   --deco-brass-dark: #6B4E16;
+  --deco-brass-soft: rgba(176,141,60,0.35);
 }
 
 [data-md-color-scheme="slate"] {
   --deco-brass: #FFB400;          /* l'ambre de ton thème sombre */
+  --deco-brass-soft: rgba(255,180,0,0.35);
 }
 
 /* 2. Séparateur Art déco sous les titres de section :
@@ -243,13 +247,13 @@
   display: none;
 }
 
-/* 2. Coins en équerre de laiton autour du bloc de contenu (mode sombre) */
-[data-md-color-scheme="slate"] .md-content {
+/* 2. Coins en équerre de laiton autour du bloc de contenu */
+.md-content {
   position: relative;
 }
 
-[data-md-color-scheme="slate"] .md-content::before,
-[data-md-color-scheme="slate"] .md-content::after {
+.md-content::before,
+.md-content::after {
   content: "";
   position: absolute;
   width: 2.2rem;
@@ -258,47 +262,22 @@
   opacity: 0.8;
 }
 
-[data-md-color-scheme="slate"] .md-content::before {
+.md-content::before {
   top: 0.4rem;
   left: 0.4rem;
   border-top: 2px solid var(--deco-brass);
   border-left: 2px solid var(--deco-brass);
-  box-shadow: inset 4px 4px 0 -2px rgba(255,180,0,0.35);
+  box-shadow: inset 4px 4px 0 -2px var(--deco-brass-soft);
 }
 
-[data-md-color-scheme="slate"] .md-content::after {
+.md-content::after {
   right: 0.4rem;
   bottom: 0.4rem;
   border-bottom: 2px solid var(--deco-brass);
   border-right: 2px solid var(--deco-brass);
-  box-shadow: inset -4px -4px 0 -2px rgba(255,180,0,0.35);
+  box-shadow: inset -4px -4px 0 -2px var(--deco-brass-soft);
 }
 
-/* 3. Animations dans un cadre de hublot en laiton riveté */
-.md-typeset .gallery video {
-  box-sizing: border-box;
-  padding: 12px;
-  border-radius: 14px;
-  --rivet: radial-gradient(circle, #FFF1C4 0 1px, var(--deco-brass-light) 1.6px, var(--deco-brass-dark) 2.6px, transparent 3.2px);
-  background:
-    var(--rivet) 0 0 / 12px 12px no-repeat,
-    var(--rivet) 50% 0 / 12px 12px no-repeat,
-    var(--rivet) 100% 0 / 12px 12px no-repeat,
-    var(--rivet) 0 50% / 12px 12px no-repeat,
-    var(--rivet) 100% 50% / 12px 12px no-repeat,
-    var(--rivet) 0 100% / 12px 12px no-repeat,
-    var(--rivet) 50% 100% / 12px 12px no-repeat,
-    var(--rivet) 100% 100% / 12px 12px no-repeat,
-    linear-gradient(135deg, var(--deco-brass-light), var(--deco-brass) 30%, var(--deco-brass-dark) 55%, var(--deco-brass) 80%, var(--deco-brass-light));
-  box-shadow:
-    0 0 0 1px var(--deco-brass-dark),
-    0 6px 18px rgba(0,0,0,0.35);
-}
-
-/* Le laiton du hublot reste doré dans les deux modes */
-.md-typeset .gallery figure {
-  --deco-brass: #B08D3C;
-}
 
 /* 1. Titres en Poiret One (police Art déco des années 30),
       texte courant inchangé (Roboto) */
@@ -316,3 +295,93 @@
 .md-typeset h2 { font-size: 1.75em; }
 .md-typeset h3 { font-size: 1.35em; }
 .md-header__title { font-size: 1.05rem; }
+
+/* =====================================================================
+   7. Mode clair : affiche Art déco
+      papier ivoire, encre noire, laiton et vert d'eau profond
+   ===================================================================== */
+
+[data-md-color-scheme="default"] {
+  --deco-ivory: #F6F1E6;
+  --deco-paper: #FBF8F1;
+  --deco-ink: #1C1B19;
+  --deco-sea: #1F5F58;            /* vert d'eau profond */
+  --deco-sea-light: #2E7D73;
+  --deco-brass: #8A6A1F;          /* laiton foncé, contraste suffisant sur ivoire */
+
+  /* couleurs Material */
+  --md-primary-fg-color: var(--deco-sea);
+  --md-primary-fg-color--light: var(--deco-sea-light);
+  --md-primary-fg-color--dark: #153F3B;
+  --md-primary-bg-color: #F6F1E6;
+  --md-primary-bg-color--light: rgba(246,241,230,0.7);
+  --md-accent-fg-color: #B08D3C;
+  --md-default-bg-color: var(--deco-ivory);
+  --md-default-fg-color: rgba(28,27,25,0.87);
+  --md-default-fg-color--light: rgba(28,27,25,0.6);
+  --md-default-fg-color--lighter: rgba(28,27,25,0.32);
+  --md-default-fg-color--lightest: rgba(138,106,31,0.25);
+  --md-typeset-color: var(--deco-ink);
+  --md-typeset-a-color: var(--deco-sea);
+  --md-code-bg-color: #EFE7D6;
+  --md-footer-bg-color: #153F3B;
+  --md-footer-bg-color--dark: #0F2F2C;
+}
+
+/* Fond : papier ivoire, très léger dégradé */
+[data-md-color-scheme="default"] .md-main {
+  background: linear-gradient(to bottom, #F6F1E6, #EEE5D2);
+}
+
+/* Feuille plus claire pour le contenu, double filet de laiton */
+[data-md-color-scheme="default"] .md-content {
+  background-color: var(--deco-paper);
+  border: 3px double rgba(138,106,31,0.45);
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 4px 16px rgba(60,45,15,0.08);
+}
+
+/* Barre du haut et onglets : vert d'eau, liseré de laiton */
+[data-md-color-scheme="default"] .md-header {
+  border-bottom: 2px solid #B08D3C;
+}
+
+[data-md-color-scheme="default"] .md-tabs {
+  border-bottom: 1px solid rgba(176,141,60,0.6);
+}
+
+/* Titres en laiton foncé, sans halo */
+[data-md-color-scheme="default"] .md-typeset h1,
+[data-md-color-scheme="default"] .md-typeset h2,
+[data-md-color-scheme="default"] .md-typeset h3 {
+  color: var(--deco-brass);
+}
+
+/* Liens : vert d'eau, survol laiton */
+[data-md-color-scheme="default"] .md-typeset a:not(.pub-link):hover {
+  color: #8A6A1F;
+}
+
+/* Légendes des figures */
+[data-md-color-scheme="default"] .md-typeset figcaption {
+  color: var(--deco-brass);
+}
+
+/* Pied de page : bandeau vert d'eau avec liseré de laiton */
+[data-md-color-scheme="default"] .md-footer {
+  border-top: 2px solid #B08D3C;
+}
+
+/* BibTeX en laiton foncé : l'ambre clair manque de contraste sur le papier */
+[data-md-color-scheme="default"] .md-typeset a.pub-link--bib {
+  color: var(--deco-brass);
+}
+
+[data-md-color-scheme="default"] .md-typeset a.pub-link--bib:hover,
+[data-md-color-scheme="default"] .md-typeset a.pub-link--bib:focus-visible,
+[data-md-color-scheme="default"] .md-typeset a.pub-link--done {
+  color: var(--deco-paper);
+  background-color: var(--deco-brass);
+  border-color: var(--deco-brass);
+}
