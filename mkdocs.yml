@@ -62,6 +62,7 @@ plugins:
   - print-site   # doit rester le dernier plugin
 
 extra_css:
+  - https://fonts.googleapis.com/css2?family=Poiret+One&display=swap
   - styles.css
 
 extra_javascript:
