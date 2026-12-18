@@ -199,3 +199,120 @@
   background-color: #4DD0C4;
   border-color: #4DD0C4;
 }
+
+/* =====================================================================
+   Ambiance Art déco sous-marine : ornements en laiton et hublots
+   ===================================================================== */
+
+:root {
+  --deco-brass: #B08D3C;          /* laiton, lisible sur fond clair */
+  --deco-brass-light: #E8C26A;
+  --deco-brass-dark: #6B4E16;
+}
+
+[data-md-color-scheme="slate"] {
+  --deco-brass: #FFB400;          /* l'ambre de ton thème sombre */
+}
+
+/* 2. Séparateur Art déco sous les titres de section :
+      losange + lignes étagées qui s'effacent */
+.md-typeset h2 {
+  position: relative;
+  padding-bottom: 0.55rem;
+}
+
+.md-typeset h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: min(100%, 15rem);
+  height: 0.55rem;
+  background:
+    /* losange */
+    linear-gradient(45deg, transparent 35%, var(--deco-brass) 35% 65%, transparent 65%) 0 50% / 0.55rem 0.55rem no-repeat,
+    /* trois lignes étagées */
+    linear-gradient(to right, var(--deco-brass), transparent) 0.85rem 0.1rem / 100% 1px no-repeat,
+    linear-gradient(to right, var(--deco-brass), transparent) 0.85rem 50% / 75% 2px no-repeat,
+    linear-gradient(to right, var(--deco-brass), transparent) 0.85rem calc(100% - 0.1rem) / 50% 1px no-repeat;
+  opacity: 0.85;
+}
+
+/* Pas de séparateur dans l'encadré Contact */
+.md-typeset .contact-card h2::after {
+  display: none;
+}
+
+/* 2. Coins en équerre de laiton autour du bloc de contenu (mode sombre) */
+[data-md-color-scheme="slate"] .md-content {
+  position: relative;
+}
+
+[data-md-color-scheme="slate"] .md-content::before,
+[data-md-color-scheme="slate"] .md-content::after {
+  content: "";
+  position: absolute;
+  width: 2.2rem;
+  height: 2.2rem;
+  pointer-events: none;
+  opacity: 0.8;
+}
+
+[data-md-color-scheme="slate"] .md-content::before {
+  top: 0.4rem;
+  left: 0.4rem;
+  border-top: 2px solid var(--deco-brass);
+  border-left: 2px solid var(--deco-brass);
+  box-shadow: inset 4px 4px 0 -2px rgba(255,180,0,0.35);
+}
+
+[data-md-color-scheme="slate"] .md-content::after {
+  right: 0.4rem;
+  bottom: 0.4rem;
+  border-bottom: 2px solid var(--deco-brass);
+  border-right: 2px solid var(--deco-brass);
+  box-shadow: inset -4px -4px 0 -2px rgba(255,180,0,0.35);
+}
+
+/* 3. Animations dans un cadre de hublot en laiton riveté */
+.md-typeset .gallery video {
+  box-sizing: border-box;
+  padding: 12px;
+  border-radius: 14px;
+  --rivet: radial-gradient(circle, #FFF1C4 0 1px, var(--deco-brass-light) 1.6px, var(--deco-brass-dark) 2.6px, transparent 3.2px);
+  background:
+    var(--rivet) 0 0 / 12px 12px no-repeat,
+    var(--rivet) 50% 0 / 12px 12px no-repeat,
+    var(--rivet) 100% 0 / 12px 12px no-repeat,
+    var(--rivet) 0 50% / 12px 12px no-repeat,
+    var(--rivet) 100% 50% / 12px 12px no-repeat,
+    var(--rivet) 0 100% / 12px 12px no-repeat,
+    var(--rivet) 50% 100% / 12px 12px no-repeat,
+    var(--rivet) 100% 100% / 12px 12px no-repeat,
+    linear-gradient(135deg, var(--deco-brass-light), var(--deco-brass) 30%, var(--deco-brass-dark) 55%, var(--deco-brass) 80%, var(--deco-brass-light));
+  box-shadow:
+    0 0 0 1px var(--deco-brass-dark),
+    0 6px 18px rgba(0,0,0,0.35);
+}
+
+/* Le laiton du hublot reste doré dans les deux modes */
+.md-typeset .gallery figure {
+  --deco-brass: #B08D3C;
+}
+
+/* 1. Titres en Poiret One (police Art déco des années 30),
+      texte courant inchangé (Roboto) */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-header__title {
+  font-family: "Poiret One", var(--md-text-font-family), sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* Poiret One est fine : un peu plus grande pour rester lisible */
+.md-typeset h1 { font-size: 2.3em; }
+.md-typeset h2 { font-size: 1.75em; }
+.md-typeset h3 { font-size: 1.35em; }
+.md-header__title { font-size: 1.05rem; }
