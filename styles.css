@@ -35,7 +35,7 @@
   margin-right: auto;
 }
 
-/* GIFs de thèse côte à côte (empilés sur petit écran) */
+/* Animations de thèse côte à côte (empilés sur petit écran) */
 .md-typeset .gallery {
   display: flex;
   flex-wrap: wrap;
@@ -49,9 +49,16 @@
   margin: 0;
 }
 
-.md-typeset .gallery img {
+.md-typeset .gallery video {
+  display: block;
   width: 100%;
   height: auto;
+}
+
+/* Une version de chaque animation par thème */
+[data-md-color-scheme="default"] .only-dark,
+[data-md-color-scheme="slate"] .only-light {
+  display: none !important;
 }
 
 /* Légendes des figures */
@@ -63,4 +70,13 @@
 
 [data-md-color-scheme="slate"] .md-typeset figcaption {
   color: #FFB400;
+}
+
+/* CV affiché directement dans la page */
+.md-typeset .pdf-embed {
+  display: block;
+  width: 100%;
+  height: 85vh;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 4px;
 }
