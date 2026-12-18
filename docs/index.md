@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-# Welcome !
+# Welcome ! { .welcome }
 
 ## About me
 

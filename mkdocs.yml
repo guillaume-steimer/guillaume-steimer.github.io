@@ -14,7 +14,7 @@ theme:
   language: en
   custom_dir: overrides
   favicon: assets/images/favicon.png
-  logo: assets/images/favicon.png
+  logo: assets/images/logo.svg
   palette:
     # 3 positions : automatique (réglage de l'ordinateur) -> clair -> sombre
     - media: "(prefers-color-scheme)"
@@ -62,10 +62,16 @@ plugins:
   - print-site   # doit rester le dernier plugin
 
 extra_css:
-  - https://fonts.googleapis.com/css2?family=Poiret+One&display=swap
+  - https://fonts.googleapis.com/css2?family=Poiret+One&family=Limelight&display=swap
   - styles.css
 
 extra_javascript:
   - javascripts/videos.js
   - javascripts/bibtex.js
   - javascripts/ocean.js
+
+extra:
+  social:
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/guillaume-steimer-a63532195/
+      name: LinkedIn
