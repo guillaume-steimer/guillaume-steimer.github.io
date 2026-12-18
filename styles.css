@@ -1,0 +1,66 @@
+/* Ambiance sous-marine / art déco : uniquement en mode sombre (slate),
+   le mode clair garde le thème Material par défaut */
+
+/* Fond général avec dégradé */
+[data-md-color-scheme="slate"] .md-main {
+  background: linear-gradient(to bottom, #0B1E2D, #122F44);
+}
+
+/* Titres avec léger glow art déco */
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2,
+[data-md-color-scheme="slate"] .md-typeset h3 {
+  color: #FFB400;
+  text-shadow: 0 0 6px rgba(255,180,0,0.6);
+}
+
+/* Liens accentués */
+[data-md-color-scheme="slate"] .md-nav__link--active,
+[data-md-color-scheme="slate"] .md-nav__link:hover {
+  color: #FFB400;
+  text-shadow: 0 0 4px rgba(255,180,0,0.5);
+}
+
+/* Blocs de contenu semi-transparents */
+[data-md-color-scheme="slate"] .md-content {
+  background-color: rgba(18,47,68,0.9);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+/* Centrage des images */
+.md-typeset img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* GIFs de thèse côte à côte (empilés sur petit écran) */
+.md-typeset .gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.md-typeset .gallery figure {
+  flex: 1 1 280px;
+  max-width: 560px;
+  margin: 0;
+}
+
+.md-typeset .gallery img {
+  width: 100%;
+  height: auto;
+}
+
+/* Légendes des figures */
+.md-typeset figcaption {
+  max-width: none;
+  font-size: 0.9em;
+  font-style: normal;
+}
+
+[data-md-color-scheme="slate"] .md-typeset figcaption {
+  color: #FFB400;
+}
