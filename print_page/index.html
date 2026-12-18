@@ -59,6 +59,9 @@
 
     
     
+  <!-- Icône GS quand on ajoute le site à l'écran d'accueil (iPhone / iPad) -->
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+
   
         <script type="text/javascript">
         document.addEventListener('DOMContentLoaded', function () {
@@ -102,8 +105,7 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href=".." title="Guillaume Steimer Homepage" class="md-header__button md-logo" aria-label="Guillaume Steimer Homepage" data-md-component="logo">
       
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <img src="../assets/images/favicon.png" alt="logo">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -133,20 +135,30 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="amber"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="amber"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 2c3.87 0 7 3.13 7 7 0 2.38-1.19 4.47-3 5.74V17c0 .55-.45 1-1 1H6c-.55 0-1-.45-1-1v-2.26C3.19 13.47 2 11.38 2 9c0-3.87 3.13-7 7-7M6 21v-1h6v1c0 .55-.45 1-1 1H7c-.55 0-1-.45-1-1M9 4C6.24 4 4 6.24 4 9c0 2.05 1.23 3.81 3 4.58V16h4v-2.42c1.77-.77 3-2.53 3-4.58 0-2.76-2.24-5-5-5m10 9h-2l-3.2 9h1.9l.7-2h3.2l.7 2h1.9zm-2.15 5.65L18 15l1.15 3.65z"/></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="amber"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="amber"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
     
-      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4M7 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 6a6 6 0 0 1 6 6c0 2.22-1.21 4.16-3 5.2V19a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-1.8c-1.79-1.04-3-2.98-3-5.2a6 6 0 0 1 6-6m2 15v1a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1zm6-10h3v2h-3zM1 11h3v2H1zM13 1v3h-2V1zM4.92 3.5l2.13 2.14-1.42 1.41L3.5 4.93zm12.03 2.13 2.12-2.13 1.43 1.43-2.13 2.12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="amber"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7M9 21v-1h6v1a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1m3-17a5 5 0 0 0-5 5c0 2.05 1.23 3.81 3 4.58V16h4v-2.42c1.77-.77 3-2.53 3-4.58a5 5 0 0 0-5-5"/></svg>
       </label>
     
   
@@ -315,8 +327,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href=".." title="Guillaume Steimer Homepage" class="md-nav__button md-logo" aria-label="Guillaume Steimer Homepage" data-md-component="logo">
       
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <img src="../assets/images/favicon.png" alt="logo">
 
     </a>
     Guillaume Steimer Homepage
@@ -528,11 +539,24 @@
         <section class="print-page" id="index" heading-number="1"><h1 id="index-welcome">Welcome !</h1>
 <h2 id="index-about-me">About me</h2>
 <p>I hold a PhD in Applied Mathematics from the <a href="https://www.unistra.fr/">University of Strasbourg</a>, where I conducted my research at the <a href="https://irma.math.unistra.fr/">Institut de Recherche Mathématique Avancée (IRMA)</a>, a Joint Research Unit (UMR 7501) of the <a href="https://www.cnrs.fr/">CNRS</a>. My PhD thesis, entitled <a href="../assets/manuscrit_steimer.pdf"><em>Model Order Reduction Method for Hamiltonian Dynamics Using Deep Learning</em></a>, focused on the use of deep learning techniques for model order reduction of Hamiltonian dynamical systems.</p>
+<div class="affiliations affiliations--past">
+  <span class="affiliations__label">Previously</span>
+  <img src="../assets/logo/logo-unistra.svg" alt="Université de Strasbourg">
+  <img src="../assets/logo/logo-irma.svg" alt="IRMA">
+  <img src="../assets/logo/logo-cnrs.svg" alt="CNRS">
+  <img src="../assets/logo/inr_logo_rouge.svg" alt="Inria">
+</div>
+
 <p>I am currently a postdoctoral researcher at the <a href="https://cerfacs.fr/">CERFACS</a> in Toulouse, working within the <a href="https://concace.gitlabpages.inria.fr/">CONCACE team</a> on hybrid AI-enhanced large-scale iterative methods.</p>
+<div class="affiliations affiliations--current">
+  <img src="../assets/logo/concace-rect-inst.png" alt="CONCACE (Airbus, CERFACS, Inria)">
+</div>
+
+<div class="contact-card">
 <h2 id="index-contact">Contact</h2>
 <p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2zm-2 0-8 5-8-5zm0 12H4V8l8 5 8-5z"/></svg></span> <a href="mailto:steimer@cerfacs.fr">steimer@cerfacs.fr</a></p>
-<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2zm-2 0-8 5-8-5zm0 12H4V8l8 5 8-5z"/></svg></span> <a href="mailto:guillaume.steimer@inria.fr">guillaume.steimer@inria.fr</a> </p>
-<p><img src="../assets/logo/concace-rect-inst.png" alt="logo-concace" width="800" align="center"/></p></section><section class="print-page" id="research" heading-number="2"><h1 id="research-research">Research</h1>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2zm-2 0-8 5-8-5zm0 12H4V8l8 5 8-5z"/></svg></span> <a href="mailto:guillaume.steimer@inria.fr">guillaume.steimer@inria.fr</a></p>
+</div></section><section class="print-page" id="research" heading-number="2"><h1 id="research-research">Research</h1>
 <h2 id="research-domain-activity">Domain &amp; activity</h2>
 <p>Since September 2026, I have been a postdoctoral researcher within the <a href="https://concace.gitlabpages.inria.fr/">CONCACE team</a>, based at <a href="https://cerfacs.fr/">CERFACS</a> in Toulouse. My research focuses on hybrid AI-enhanced large-scale iterative methods.</p>
 <p>From October 2021 to September 2025, I was a PhD student within the <a href="https://irma.math.unistra.fr/teams/moco.html">MOCO</a> and <a href="https://www.inria.fr/en/macaron">MACARON</a> teams. My research focused on model order reduction (MOR) for Hamiltonian systems.</p>
