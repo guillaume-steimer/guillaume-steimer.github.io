@@ -14,13 +14,13 @@ From October 2021 to September 2025, I was a PhD student within the [MOCO](https
 
 <div class="gallery">
 <figure>
-  <img src="../assets/shallow_water_light.gif#only-light" srcset="../assets/shallow_water_light.gif 1x, ../assets/shallow_water_light@2x.gif 2x" width="560" height="440" alt="shallow_water" loading="lazy">
-  <img src="../assets/shallow_water_dark.gif#only-dark" srcset="../assets/shallow_water_dark.gif 1x, ../assets/shallow_water_dark@2x.gif 2x" width="560" height="440" alt="shallow_water" loading="lazy">
+  <video class="lazy-video only-light" data-src="../assets/videos/shallow_water_light.mp4" poster="../assets/videos/shallow_water_light.jpg" width="560" height="440" muted loop playsinline aria-label="shallow_water"></video>
+  <video class="lazy-video only-dark" data-src="../assets/videos/shallow_water_dark.mp4" poster="../assets/videos/shallow_water_dark.jpg" width="560" height="440" muted loop playsinline aria-label="shallow_water"></video>
   <figcaption>Figure – Shallow water simulation.</figcaption>
 </figure>
 <figure>
-  <img src="../assets/two_stream_light.gif#only-light" srcset="../assets/two_stream_light.gif 1x, ../assets/two_stream_light@2x.gif 2x" width="560" height="440" alt="two_stream" loading="lazy">
-  <img src="../assets/two_stream_dark.gif#only-dark" srcset="../assets/two_stream_dark.gif 1x, ../assets/two_stream_dark@2x.gif 2x" width="560" height="440" alt="two_stream" loading="lazy">
+  <video class="lazy-video only-light" data-src="../assets/videos/two_stream_light.mp4" poster="../assets/videos/two_stream_light.jpg" width="560" height="440" muted loop playsinline aria-label="two_stream"></video>
+  <video class="lazy-video only-dark" data-src="../assets/videos/two_stream_dark.mp4" poster="../assets/videos/two_stream_dark.jpg" width="560" height="440" muted loop playsinline aria-label="two_stream"></video>
   <figcaption>Figure – Two-stream instability (Vlasov–Poisson).</figcaption>
 </figure>
 </div>

@@ -16,8 +16,8 @@ I am currently a postdoctoral researcher at the [CERFACS](https://cerfacs.fr/) i
 
 ## Contact
 
-[steimer@cerfacs.fr](mailto:steimer@cerfacs.fr)
+:material-email-outline: [steimer@cerfacs.fr](mailto:steimer@cerfacs.fr)
 
-[guillaume.steimer@inria.fr](mailto:guillaume.steimer@inria.fr) 
+:material-email-outline: [guillaume.steimer@inria.fr](mailto:guillaume.steimer@inria.fr) 
 
 <img src="assets/logo/concace-rect-inst.png" alt="logo-concace" width="800" align="center"/>
