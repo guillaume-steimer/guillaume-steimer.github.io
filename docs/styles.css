@@ -80,3 +80,76 @@
   border: 1px solid var(--md-default-fg-color--lightest);
   border-radius: 4px;
 }
+
+/* Accueil : logos d'affiliation */
+.md-typeset .affiliations {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem 2rem;
+  margin: 1.2rem 0 1.6rem;
+}
+
+.md-typeset .affiliations img {
+  margin: 0;
+  width: auto;
+}
+
+/* Poste actuel : CONCACE bien visible */
+.md-typeset .affiliations--current img {
+  max-width: min(100%, 420px);
+}
+
+/* Anciennes affiliations : petites et discrètes, en couleur au survol */
+.md-typeset .affiliations--past {
+  gap: 0.8rem 1.6rem;
+}
+
+.md-typeset .affiliations--past img {
+  height: 2.2rem;
+  filter: grayscale(1);
+  opacity: 0.55;
+  transition: filter 0.2s, opacity 0.2s;
+}
+
+.md-typeset .affiliations--past img:hover {
+  filter: none;
+  opacity: 1;
+}
+
+.md-typeset .affiliations__label {
+  font-size: 0.75em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--md-default-fg-color--light);
+}
+
+/* En mode sombre, les logos (bleu marine, noir) sur une pastille claire */
+[data-md-color-scheme="slate"] .md-typeset .affiliations img {
+  background: #F4F6F8;
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .affiliations--past img {
+  opacity: 0.7;
+}
+
+/* Accueil : encadré Contact */
+.md-typeset .contact-card {
+  margin-top: 2rem;
+  padding: 0.2rem 1.4rem 0.6rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-left: 4px solid var(--md-accent-fg-color);
+  border-radius: 6px;
+  background: var(--md-code-bg-color);
+}
+
+.md-typeset .contact-card h2 {
+  margin-top: 0.8rem;
+}
+
+.md-typeset .contact-card p {
+  margin: 0.5rem 0;
+}

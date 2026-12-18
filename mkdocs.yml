@@ -4,6 +4,7 @@ copyright: © 2026 Guillaume Steimer
 
 markdown_extensions:
   - attr_list
+  - md_in_html
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
@@ -11,21 +12,31 @@ markdown_extensions:
 theme:
   name: material
   language: en
+  custom_dir: overrides
+  favicon: assets/images/favicon.png
+  logo: assets/images/favicon.png
   palette:
+    # 3 positions : automatique (réglage de l'ordinateur) -> clair -> sombre
+    - media: "(prefers-color-scheme)"
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/lightbulb-auto-outline
+        name: Switch to light mode
     - media: "(prefers-color-scheme: light)"
       primary: teal        # bleu/turquoise profond, ambiance sous-marine
       accent: amber        # accent chaud, bronze/or
       scheme: default
       toggle:
-        icon: material/toggle-switch
+        icon: material/lightbulb-on
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       primary: teal        # bleu sombre, sous-marin
       accent: amber        # accent chaud
       scheme: slate
       toggle:
-        icon: material/toggle-switch-off-outline
-        name: Switch to light mode
+        icon: material/lightbulb-outline
+        name: Switch to system preference
 
   features:
     - navigation.instant
