@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://guillaume-steimer.github.io/sitemap.xml
