@@ -406,14 +406,16 @@
    5. Bulles et reflets (mode sombre uniquement)
    ===================================================================== */
 
+/* Pas de z-index ni d'isolation ici : cela enfermerait le menu mobile
+   (tiroir, dans .md-main__inner) sous le voile gris de Material, et les
+   onglets deviendraient impossibles à toucher. Le contenu passe devant
+   la mer simplement parce qu'il vient après elle dans la page. */
 .md-main {
   position: relative;
-  isolation: isolate;
 }
 
 .md-main__inner {
   position: relative;
-  z-index: 1;
 }
 
 .ocean {
