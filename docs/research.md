@@ -32,8 +32,8 @@ From October 2021 to September 2025, I was a PhD student within the [MOCO](https
   Adv. Comput. Math., 2026.  
   [DOI](https://doi.org/10.1007/s10444-026-10364-x){ .pub-link } [HAL v1](https://hal.science/hal-05116555){ .pub-link } [arXiv v1](https://arxiv.org/abs/2506.15203){ .pub-link } [BibTeX](assets/bib/cote2026reduced.bib){ .pub-link .pub-link--bib title="Copy BibTeX" }
 
-* *Reduced order modeling using auto-encoder and Hamiltonian neural networks*  
-  R. Côte, E. Franck, L. Navoret, V. Vigon, G. Steimer  
+* *Hamiltonian Reduction Using a Convolutional Auto-Encoder Coupled to a Hamiltonian Neural Network*  
+  R. Côte, E. Franck, L. Navoret, G. Steimer, V. Vigon  
   Commun. in Comput. Phys., 2025.  
   [DOI](https://doi.org/10.4208/cicp.OA-2023-0300){ .pub-link } [HAL](https://hal.science/hal-04237799){ .pub-link } [arXiv](https://arxiv.org/abs/2311.06104){ .pub-link } [BibTeX](assets/bib/cote2025hamiltonian.bib){ .pub-link .pub-link--bib title="Copy BibTeX" }
 
@@ -48,7 +48,7 @@ From October 2021 to September 2025, I was a PhD student within the [MOCO](https
 * *Model order reduction method for Hamiltonian dynamics using deep learning*  
   G. Steimer  
   PhD thesis, Université de Strasbourg, 2025.  
-  [HAL](https://theses.hal.science/tel-05219770){ .pub-link } [PDF](assets/manuscrit_steimer.pdf){ .pub-link } [BibTeX](assets/bib/steimer2025thesis.bib){ .pub-link .pub-link--bib title="Copy BibTeX" }
+  [HAL](https://theses.hal.science/tel-05351737){ .pub-link } [PDF](assets/manuscrit_steimer.pdf){ .pub-link } [BibTeX](assets/bib/steimer2025thesis.bib){ .pub-link .pub-link--bib title="Copy BibTeX" }
 
 ## (Some) conferences, oral presentations and seminars
 
