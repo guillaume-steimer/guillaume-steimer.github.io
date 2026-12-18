@@ -39,7 +39,7 @@ From October 2021 to September 2025, I was a PhD student within the [MOCO](https
 
 
 * *Hyperbolic reduced model for Vlasov-Poisson equation with Fokker-Planck collision*   
-  E. Franck, I. Labanni, Y. Nasseri, L. Navoret, G. Parasiliti Rantone, G. Steimer  
+  E. Franck, I. Lannabi, Y. Nasseri, L. Navoret, G. Parasiliti Rantone, G. Steimer  
   ESAIM: ProcS; 2024.  
   [DOI](https://doi.org/10.1051/proc/202477213){ .pub-link } [HAL](https://hal.science/hal-04099697v3){ .pub-link } [BibTeX](assets/bib/franck2024hyperbolic.bib){ .pub-link .pub-link--bib title="Copy BibTeX" }
 
@@ -72,8 +72,25 @@ From October 2021 to September 2025, I was a PhD student within the [MOCO](https
   4th International Nonlinear Dynamics Conference (NODYCON 2025), New-York, USA, June 25, 2025.  
   [Slides](assets/slides/slides_nodycon_2025.pdf){ .pub-link }
 
-*In progress*
+* *Reduced Particle in Cell method for the Vlasov-Poisson system using auto-encoder and Hamiltonian neural networks*  
+  R. Côte, E. Franck, L. Navoret, G. Steimer, V. Vigon  
+  3rd IACM Digital Twins in Engineering Conference & 1st ECCOMAS Artificial Intelligence and Computational Methods in Applied Science (DTE & AICOMAS), Paris, France, February 2025.
 
+* *Reduced order modeling using auto-encoder and Hamiltonian neural networks*  
+  R. Côte, E. Franck, L. Navoret, G. Steimer, V. Vigon  
+  Math 2 Product (M2P): Emerging Technologies in Computational Science for Industry, Sustainability and Innovation, Taormina, Italy, May 2023.
+
+* *Data driven reduced modeling of the Vlasov-Poisson equation*  
+  R. Côte, E. Franck, L. Navoret, G. Steimer, V. Vigon  
+  Numerical Methods for the Kinetic Equations of Plasma Physics (NumKin), Garching, Germany, November 2022.
+
+* *Data driven reduced modeling of the Vlasov-Poisson equation*  
+  R. Côte, E. Franck, L. Navoret, G. Steimer, V. Vigon  
+  Model Reduction and Surrogate Modeling (MORE), Berlin, Germany, September 2022.
+
+* *Data driven reduced modeling of the Vlasov-Poisson equation*  
+  R. Côte, E. Franck, N. Crouseilles, L. Navoret, G. Steimer, V. Vigon  
+  8th European Congress on Computational Methods in Applied Sciences and Engineering (ECCOMAS), Oslo, Norway, June 2022.
 
 
 ## CEMRACS summer school 2022
