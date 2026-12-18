@@ -64,11 +64,33 @@
 }
 
 /* Légendes des figures */
+/* Légende en plaque Art déco : filets de laiton, losanges,
+   petites capitales espacées (le texte de la légende ne change pas) */
 .md-typeset figcaption {
+  display: table;
   max-width: none;
-  font-size: 0.9em;
+  margin: 0.9rem auto 0;
+  padding: 0.3rem 0.9rem;
+  font-family: "Poiret One", var(--md-text-font-family), sans-serif;
+  font-weight: 700;
+  font-size: 0.78em;
   font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  border-top: 1px solid var(--deco-brass);
+  border-bottom: 1px solid var(--deco-brass);
 }
+
+.md-typeset figcaption::before,
+.md-typeset figcaption::after {
+  content: "\25C6";              /* losange ◆ */
+  color: var(--deco-brass);
+  font-size: 0.8em;
+  vertical-align: 0.1em;
+}
+
+.md-typeset figcaption::before { margin-right: 0.7em; }
+.md-typeset figcaption::after  { margin-left: 0.7em; }
 
 [data-md-color-scheme="slate"] .md-typeset figcaption {
   color: #FFB400;

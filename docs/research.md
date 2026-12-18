@@ -16,12 +16,12 @@ From October 2021 to September 2025, I was a PhD student within the [MOCO](https
 <figure>
   <video class="lazy-video only-light" data-src="../assets/videos/shallow_water_light.mp4" poster="../assets/videos/shallow_water_light.jpg" width="560" height="440" muted loop playsinline aria-label="shallow_water"></video>
   <video class="lazy-video only-dark" data-src="../assets/videos/shallow_water_dark.mp4" poster="../assets/videos/shallow_water_dark.jpg" width="560" height="440" muted loop playsinline aria-label="shallow_water"></video>
-  <figcaption>Figure – Shallow water simulation.</figcaption>
+  <figcaption>Shallow water simulation.</figcaption>
 </figure>
 <figure>
   <video class="lazy-video only-light" data-src="../assets/videos/two_stream_light.mp4" poster="../assets/videos/two_stream_light.jpg" width="560" height="440" muted loop playsinline aria-label="two_stream"></video>
   <video class="lazy-video only-dark" data-src="../assets/videos/two_stream_dark.mp4" poster="../assets/videos/two_stream_dark.jpg" width="560" height="440" muted loop playsinline aria-label="two_stream"></video>
-  <figcaption>Figure – Two-stream instability (Vlasov–Poisson).</figcaption>
+  <figcaption>Two-stream instability (Vlasov–Poisson).</figcaption>
 </figure>
 </div>
 
