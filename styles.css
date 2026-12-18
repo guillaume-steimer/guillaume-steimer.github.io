@@ -153,3 +153,49 @@
 .md-typeset .contact-card p {
   margin: 0.5rem 0;
 }
+
+/* Research : liens des publications en petites pastilles */
+.md-typeset a.pub-link {
+  display: inline-block;
+  margin: 0.25rem 0.2rem 0 0;
+  padding: 0.05rem 0.6rem;
+  font-size: 0.72em;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+  color: var(--md-primary-fg-color);
+  border: 1px solid currentColor;
+  border-radius: 1rem;
+  text-decoration: none;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.md-typeset a.pub-link:hover,
+.md-typeset a.pub-link:focus-visible {
+  color: var(--md-primary-bg-color);
+  background-color: var(--md-primary-fg-color);
+  border-color: var(--md-primary-fg-color);
+}
+
+/* BibTeX en ambre, pour le distinguer des liens */
+.md-typeset a.pub-link--bib {
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset a.pub-link--bib:hover,
+.md-typeset a.pub-link--bib:focus-visible,
+.md-typeset a.pub-link--done {
+  color: #0B1E2D;
+  background-color: var(--md-accent-fg-color);
+  border-color: var(--md-accent-fg-color);
+}
+
+[data-md-color-scheme="slate"] .md-typeset a.pub-link:not(.pub-link--bib) {
+  color: #4DD0C4;
+}
+
+[data-md-color-scheme="slate"] .md-typeset a.pub-link:not(.pub-link--bib):hover {
+  color: #0B1E2D;
+  background-color: #4DD0C4;
+  border-color: #4DD0C4;
+}
