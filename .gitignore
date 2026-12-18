@@ -10,3 +10,6 @@ venv.bak/
 # VSCode (garde devcontainer.json, ignore le reste du réglage local)
 .vscode/*
 !.vscode/settings.json
+
+# Site généré par MkDocs (déployé sur la branche gh-pages)
+site/
